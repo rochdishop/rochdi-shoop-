@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rochdi Shop - وجهتك المثالية للحصول على ماكينة القهوة Kitchen Lab KL-CM-PM750 بجودة استثنائية وسعر منافس مع توصيل مجاني وضمان سنتين.">
+  <title>Rochdi Shop | ماكينة القهوة Kitchen Lab</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+  <style>
+    body { font-family: 'DM Sans', sans-serif; }
+    .font-serif { font-family: 'Playfair Display', serif; }
+    
+    /* Watermark Effect */
+    .watermark-text {
+      position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden;
+    }
+    .watermark-inner {
+      position: absolute; inset: -100%; width: 300%; height: 300%;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center;
+      transform: rotate(-30deg); gap: 40px;
+    }
+    .watermark-inner span {
+      font-size: 2.5rem; font-weight: 700; color: rgba(0,0,0,0.03);
+      white-space: nowrap; font-family: 'Playfair Display', serif;
+    }
+    
+    /* WhatsApp Pulse Animation */
+    @keyframes whatsapp-pulse {
+      0%, 100% { transform: scale(1); box-shadow: 0 4px 20px rgba(37,211,102,0.4); }
+      50% { transform: scale(1.05); box-shadow: 0 6px 30px rgba(37,211,102,0.6); }
+    }
+    .wa-btn {
+      animation: whatsapp-pulse 2s ease-in-out infinite;
+      position: fixed; bottom: 2rem; left: 2rem; z-index: 50;
+      width: 64px; height: 64px; border-radius: 50%;
+      background: #25D366; display: flex; align-items: center; justify-content: center;
+      transition: all 0.3s ease;
+    }
+    .wa-btn:hover { transform: scale(1.1); }
+    
+    /* Gallery Hover Effect */
+    .gallery-item { overflow: hidden; border-radius: 16px; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); }
+    .gallery-item img { transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+    .gallery-item:hover img { transform: scale(1.08); }
+    .gallery-item:hover { box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
+  </style>
+</head>
+
+<body class="min-h-screen relative bg-stone-50 text-stone-800">
+  
+  <!-- Watermark Background -->
+  <div class="watermark-text" aria-hidden="true">
+    <div class="watermark-inner" id="watermark"></div>
+  </div>
+
+  <div class="relative z-10">
+    
+    <!-- Hero Section -->
+    <header class="w-full">
+      <div class="relative w-full" style="max-height: 75vh; overflow: hidden;">
+        <img data-template-id="hero-img" class="w-full h-full object-cover" loading="eager" style="max-height: 75vh;" src="https://i.ibb.co/bRvNPXd6/IMG-20260801-WA0013.webp" alt="منتج Rochdi Shop الرئيسي">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent flex items-end">
+          <div class="p-8 md:p-16 max-w-3xl mx-auto w-full text-center md:text-right">
+            <h1 data-template-id="hero-title" class="font-serif text-white drop-shadow-lg text-4xl md:text-5xl lg:text-6xl font-bold mb-4">Rochdi Shop</h1>
+            <p data-template-id="hero-subtitle" class="text-white/90 text-lg md:text-2xl font-medium drop-shadow-md">منتجات مميزة بجودة عالية وأسعار منافسة</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section data-template-id="about-section" class="py-20 px-6 bg-white/80 backdrop-blur-sm">
+      <div class="max-w-4xl mx-auto text-center">
+        <div class="inline-block p-3 rounded-full bg-stone-100 mb-6">
+          <svg class="w-8 h-8 text-stone-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+        </div>
+        <h2 data-template-id="about-title" class="font-serif text-stone-900 font-bold text-3xl md:text-4xl mb-6">من نحن</h2>
+        <p data-template-id="about-text" class="text-stone-600 leading-relaxed max-w-2xl mx-auto text-lg">Rochdi Shop هو وجهتك المثالية للحصول على أفضل المنتجات بجودة استثنائية. نحرص على تقديم تجربة تسوق فريدة تجمع بين الأناقة والثقة.</p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 px-6 bg-stone-50">
+      <div class="max-w-6xl mx-auto">
+        <h2 data-template-id="gallery-title" class="font-serif text-stone-900 font-bold text-3xl md:text-4xl text-center mb-12">معرض المنتجات</h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+          <div class="gallery-item"><img data-template-id="gal-1" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/7JfwKZhV/IMG-20260801-WA0012.webp" alt="منتج 1"></div>
+          <div class="gallery-item"><img data-template-id="gal-2" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/JjX7Cn1R/IMG-20260801-WA0011.webp" alt="منتج 2"></div>
+          <div class="gallery-item"><img data-template-id="gal-3" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/CpmLVKxG/IMG-20260801-WA0014.webp" alt="منتج 3"></div>
+          <div class="gallery-item"><img data-template-id="gal-4" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/cSLDm3jH/1000180659-avif.webp" alt="منتج 4"></div>
+          <div class="gallery-item"><img data-template-id="gal-5" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/BmP7s1T/1000180642.png" alt="منتج 5"></div>
+          <div class="gallery-item"><img data-template-id="gal-6" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/LznyGKwj/1000180653.jpg" alt="منتج 6"></div>
+          <div class="gallery-item md:col-span-2 lg:col-span-2"><img data-template-id="gal-7" class="w-full h-48 md:h-64 object-cover" loading="lazy" src="https://i.ibb.co/bMkDV9Hs/1000180639.jpg" alt="منتج 7"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section data-template-id="product-section" class="py-20 px-6 bg-white">
+      <div class="max-w-5xl mx-auto">
+        <h2 data-template-id="product-title" class="font-serif text-stone-900 font-bold text-3xl md:text-4xl text-center mb-12">☕ Kitchen Lab KL-CM-PM750</h2>
+        
+        <div class="grid md:grid-cols-2 gap-10 mb-16">
+          <!-- Left Column -->
+          <div>
+            <h3 data-template-id="product-name" class="font-serif text-stone-900 font-bold text-2xl mb-4">استمتع بقهوة لذيذة كل صباح مع Kitchen Lab KL-CM-PM750</h3>
+            <p data-template-id="product-desc" class="text-stone-600 leading-relaxed mb-8 text-lg">حوّل روتينك اليومي إلى لحظة استمتاع مع ماكينة القهوة Kitchen Lab، المصممة لتحضير قهوة غنية بالنكهة بسهولة وسرعة. سواء كنت في المنزل أو المكتب، ستستمتع بفنجان قهوة ساخن في دقائق.</p>
+            
+            <h4 data-template-id="why-choose-title" class="text-stone-900 font-bold text-lg mb-4 flex items-center gap-2">
+              <span>✨</span> لماذا تختار Kitchen Lab؟
+            </h4>
+            <ul data-template-id="why-choose-list" class="space-y-3 mb-8">
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>تصميم عصري وأنيق يناسب جميع المطابخ</span>
+              </li>
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>إبريق زجاجي كبير بسعة 1.8 لتر</span>
+              </li>
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>فلتر قابل للغسل وإعادة الاستخدام</span>
+              </li>
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>تشغيل سهل بضغطة زر واحدة</span>
+              </li>
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>قاعدة تسخين للحفاظ على دفء القهوة</span>
+              </li>
+              <li class="flex items-start gap-3 text-stone-700">
+                <svg class="w-5 h-5 text-green-600 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                <span>أجزاء قابلة للفك والتنظيف بسهولة</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column -->
+          <div class="bg-stone-50 p-8 rounded-2xl border border-stone-100">
+            <h4 data-template-id="specs-title" class="text-stone-900 font-bold text-lg mb-4 flex items-center gap-2">
+              <span>📦</span> محتويات العلبة
+            </h4>
+            <p data-template-id="specs-content" class="text-stone-600 leading-relaxed mb-8 space-y-2 block">
+              • ماكينة القهوة Kitchen Lab<br>
+              • إبريق زجاجي<br>
+              • فلتر قابل لإعادة الاستخدام<br>
+              • حامل الفلتر<br>
+              • ملعقة قياس<br>
+              • دليل الاستخدام
+            </p>
+            
+            <h4 data-template-id="package-title" class="text-stone-900 font-bold text-lg mb-4 flex items-center gap-2">
+              <span>👨‍👩‍👧‍👦</span> مثالية لـ
+            </h4>
+            <p data-template-id="package-content" class="text-stone-600 leading-relaxed font-medium">
+              🏠 المنزل &nbsp;|&nbsp; 🏢 المكتب &nbsp;|&nbsp; 👥 استقبال الضيوف &nbsp;|&nbsp; 👨‍👩‍👧‍👦 العائلة
+            </p>
+          </div>
+        </div>
+
+        <!-- Offer Box -->
+        <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8 md:p-10 border border-green-100 shadow-sm">
+          <h4 data-template-id="offer-title" class="text-stone-900 font-bold text-xl text-center mb-6">💰 العرض الحالي</h4>
+          <div class="text-center space-y-3 text-stone-800 font-medium text-lg">
+            <p data-template-id="offer-content" class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
+              <span class="bg-red-100 text-red-700 px-4 py-1 rounded-full font-bold text-xl">🔥 280 درهم فقط بدل 300 درهم</span>
+              <span>🚚 توصيل مجاني لجميع المدن المغربية</span>
+            </p>
+            <p class="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-8">
+              <span>💵 الدفع عند الاستلام</span>
+              <span>🛡️ ضمان لمدة سنتين</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section data-template-id="reviews-section" class="py-20 px-6 bg-stone-50">
+      <div class="max-w-5xl mx-auto">
+        <h2 data-template-id="reviews-title" class="font-serif text-stone-900 font-bold text-3xl md:text-4xl text-center mb-12">⭐ آراء الزبناء من المغرب</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+          
+          <!-- Review 1 -->
+          <div data-template-id="review-1" class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+            <svg class="absolute top-6 left-6 w-8 h-8 text-stone-200" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V11C14.017 11.5523 13.5693 12 13.017 12H12.017V5H22.017V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM5.0166 21L5.0166 18C5.0166 16.8954 5.91203 16 7.0166 16H10.0166C10.5689 16 11.0166 15.5523 11.0166 15V9C11.0166 8.44772 10.5689 8 10.0166 8H6.0166C5.46432 8 5.0166 8.44772 5.0166 9V11C5.0166 11.5523 4.56889 12 4.0166 12H3.0166V5H13.0166V15C13.0166 18.3137 10.3303 21 7.0166 21H5.0166Z"></path></svg>
+            <div class="flex items-center mb-4">
+              <span data-template-id="review-1-stars" class="text-yellow-400 text-lg tracking-widest">★★★★★</span>
+            </div>
+            <p data-template-id="review-1-text" class="text-stone-600 leading-relaxed mb-4 relative z-10">والله ماكينة رهيبة! القهوة لي تطلع منها تاع طعم وجودة، ونقية بزاف. السعر معقول و التوصيل كان تقيل. صراحة حيت كنت متخرجش خرجت فالمقهى اليوم كي شفت ديك الماكينة!</p>
+            <div class="flex items-center gap-3 border-t border-stone-100 pt-4">
+              <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center font-bold text-stone-600">م</div>
+              <div>
+                <p data-template-id="review-1-name" class="text-stone-900 font-bold text-sm">محمد</p>
+                <p data-template-id="review-1-city" class="text-stone-500 text-xs">مراكش</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div data-template-id="review-2" class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+            <svg class="absolute top-6 left-6 w-8 h-8 text-stone-200" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V11C14.017 11.5523 13.5693 12 13.017 12H12.017V5H22.017V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM5.0166 21L5.0166 18C5.0166 16.8954 5.91203 16 7.0166 16H10.0166C10.5689 16 11.0166 15.5523 11.0166 15V9C11.0166 8.44772 10.5689 8 10.0166 8H6.0166C5.46432 8 5.0166 8.44772 5.0166 9V11C5.0166 11.5523 4.56889 12 4.0166 12H3.0166V5H13.0166V15C13.0166 18.3137 10.3303 21 7.0166 21H5.0166Z"></path></svg>
+            <div class="flex items-center mb-4">
+              <span data-template-id="review-2-stars" class="text-yellow-400 text-lg tracking-widest">★★★★★</span>
+            </div>
+            <p data-template-id="review-2-text" class="text-stone-600 leading-relaxed mb-4 relative z-10">تسهيل بزاف! نقرض الزر وتطلع القهوة طازة. التصميم ديالها مزيان جداً ومناسب للديكور ديالنا. التنظيف سهل والفلتر ديالها ما كاين شي مشكل. كنصحك بها أمرها موثوقة!</p>
+            <div class="flex items-center gap-3 border-t border-stone-100 pt-4">
+              <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center font-bold text-stone-600">ف</div>
+              <div>
+                <p data-template-id="review-2-name" class="text-stone-900 font-bold text-sm">فاطمة</p>
+                <p data-template-id="review-2-city" class="text-stone-500 text-xs">فاس</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div data-template-id="review-3" class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+            <svg class="absolute top-6 left-6 w-8 h-8 text-stone-200" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V11C14.017 11.5523 13.5693 12 13.017 12H12.017V5H22.017V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM5.0166 21L5.0166 18C5.0166 16.8954 5.91203 16 7.0166 16H10.0166C10.5689 16 11.0166 15.5523 11.0166 15V9C11.0166 8.44772 10.5689 8 10.0166 8H6.0166C5.46432 8 5.0166 8.44772 5.0166 9V11C5.0166 11.5523 4.56889 12 4.0166 12H3.0166V5H13.0166V15C13.0166 18.3137 10.3303 21 7.0166 21H5.0166Z"></path></svg>
+            <div class="flex items-center mb-4">
+              <span data-template-id="review-3-stars" class="text-yellow-400 text-lg tracking-widest">★★★★★</span>
+            </div>
+            <p data-template-id="review-3-text" class="text-stone-600 leading-relaxed mb-4 relative z-10">استعملتها في المكتب والنتيجة رائعة! القهوة دايمة ساخنة والقاعدة ديالها تحتفظ بالحرارة بزاف. زملائي فالشغل دايوا يسألوني شنو ديك الماكينة الرهيبة. ما طابت بيهم!</p>
+            <div class="flex items-center gap-3 border-t border-stone-100 pt-4">
+              <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center font-bold text-stone-600">أ</div>
+              <div>
+                <p data-template-id="review-3-name" class="text-stone-900 font-bold text-sm">أحمد</p>
+                <p data-template-id="review-3-city" class="text-stone-500 text-xs">الدار البيضاء</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 4 -->
+          <div data-template-id="review-4" class="bg-white p-8 rounded-2xl shadow-sm border border-stone-100 relative">
+            <svg class="absolute top-6 left-6 w-8 h-8 text-stone-200" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 8.44772 14.017 9V11C14.017 11.5523 13.5693 12 13.017 12H12.017V5H22.017V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM5.0166 21L5.0166 18C5.0166 16.8954 5.91203 16 7.0166 16H10.0166C10.5689 16 11.0166 15.5523 11.0166 15V9C11.0166 8.44772 10.5689 8 10.0166 8H6.0166C5.46432 8 5.0166 8.44772 5.0166 9V11C5.0166 11.5523 4.56889 12 4.0166 12H3.0166V5H13.0166V15C13.0166 18.3137 10.3303 21 7.0166 21H5.0166Z"></path></svg>
+            <div class="flex items-center mb-4">
+              <span data-template-id="review-4-stars" class="text-yellow-400 text-lg tracking-widest">★★★★★</span>
+            </div>
+            <p data-template-id="review-4-text" class="text-stone-600 leading-relaxed mb-4 relative z-10">كنت متخوفة الصداع في الاستخدام بس لا، سهلة بزاف حتى أطفالي يفهمو كيفاش يستعملوها. الضمان ديالها راجعين بيه نحن بزاف. قيمة فالفلوس صراحة، كنصح بيها جداً!</p>
+            <div class="flex items-center gap-3 border-t border-stone-100 pt-4">
+              <div class="w-10 h-10 rounded-full bg-stone-200 flex items-center justify-center font-bold text-stone-600">س</div>
+              <div>
+                <p data-template-id="review-4-name" class="text-stone-900 font-bold text-sm">سارة</p>
+                <p data-template-id="review-4-city" class="text-stone-500 text-xs">طنجة</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section data-template-id="cta-section" class="py-20 px-6 bg-gradient-to-br from-stone-900 to-stone-800 text-white">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 data-template-id="cta-title" class="font-serif text-white font-bold text-3xl md:text-4xl mb-4">تواصل معنا الآن</h2>
+        <p data-template-id="cta-text" class="text-stone-300 mb-10 text-lg">لا تتردد في التواصل معنا عبر واتساب للاستفسار أو الطلب</p>
+        <a href="https://wa.me/212752515184?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%83%D9%85" target="_blank" rel="noopener noreferrer">
+          <button data-template-id="cta-button" class=
